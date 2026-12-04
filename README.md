@@ -20,3 +20,4 @@ Simular a operação real de vendas e controle de estoque de doces e guloseimas,
 - Modelagem relacional e integridade referencial
 - Agregações e métricas financeiras (faturamento, lucro líquido e ticket por cliente)
 - Monitoramento de alertas de reposição de estoque
+  
