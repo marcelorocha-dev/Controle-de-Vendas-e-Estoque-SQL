@@ -31,3 +31,4 @@ CREATE TABLE itens_venda (
     FOREIGN KEY (id_venda) REFERENCES vendas(id_venda),
     FOREIGN KEY (id_produto) REFERENCES produtos(id_produto)
 );
+  
