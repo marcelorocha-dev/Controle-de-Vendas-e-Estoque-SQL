@@ -1,4 +1,5 @@
-![Capa do Projeto Controle de Vendas e Estoque com SQL](capa.png)
+![Capa do Projeto Controle de Vendas e Estoque com SQL](Controle%20de%20Vendas%20e%20Estoque.jpg)
+
 
 
 
