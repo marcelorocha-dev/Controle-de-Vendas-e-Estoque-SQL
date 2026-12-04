@@ -1,3 +1,9 @@
+![Capa do Projeto Controle de Vendas e Estoque com SQL](capa.png)
+
+
+
+
+
 # Controle de Vendas e Estoque com SQL
 
 Projeto prático de modelagem de banco de dados relacional e análise de dados de negócio utilizando SQL (PostgreSQL).
