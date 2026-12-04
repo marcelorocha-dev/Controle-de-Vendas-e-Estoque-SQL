@@ -40,3 +40,4 @@ FROM vendas v
 JOIN itens_venda iv ON v.id_venda = iv.id_venda
 GROUP BY v.forma_pagamento;
     
+   
